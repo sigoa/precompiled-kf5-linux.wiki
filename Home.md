@@ -2,6 +2,7 @@ pass -DCMAKE_PREFIX_PATH=~/kf5-release to your cmake command.
 This makes sure your find_package calls can succeed:
 
 cd build_in_here
+
 cmake ..  -DCMAKE_PREFIX_PATH=~/kf5-release
 
 -----
