@@ -12,3 +12,5 @@ cmake ..  -DCMAKE_PREFIX_PATH=~/kf5-release
 ### Some practical hints: 
 you definitely also need to _sudo make install_ on the latest ECM macros v.47:
 https://github.com/KDE/extra-cmake-modules/archive/v5.47.0.tar.gz
+
+After that, Ark 17 will build, but not KFind. KFind could succeed to compile, just it wouldn't, see.
