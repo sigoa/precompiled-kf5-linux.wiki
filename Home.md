@@ -9,5 +9,6 @@ cmake ..  -DCMAKE_PREFIX_PATH=~/kf5-release
 
 "make sure, sth. _**can**_ succeed"? very unclear verbiage. You want to make sure, you succeed. But you can't with this stuff.
 
-Some practical hints: you definitely also need to ** sudo make install** on the latest ECM macros v.47:
+### Some practical hints: 
+you definitely also need to ** sudo make install** on the latest ECM macros v.47:
 https://github.com/KDE/extra-cmake-modules/archive/v5.47.0.tar.gz
